@@ -1,130 +1,90 @@
 [
  {
-  "id": "2126228281091674240",
-  "created_at": "2026-11-27T08:15:00Z",
-  "user": "esa",
-  "text": "2.3 million students. In just one year That’s how many young people our space exploration education activities reached across Europe, together with 66 600+ teachers and educators.\nBecause the future of exploration starts in the classroom, with curiosity. \nThat’s why we’re boosting European space exploration. On 15 December, ministers from ESA Member States meet in Rome for #IMM26, where their choices will help shape Europe’s future in space.\nRead more here:",
-  "zh": "欧空局：过去一年，航天探索教育活动覆盖欧洲230万名学生和6.66万多名教师。12月15日，成员国部长将在罗马举行#IMM26中期部长级会议，决定将影响欧洲未来的航天探索。",
-  "url": "https://x.com/esa/status/2126228281091674240"
+  "id": "2127156968091525286",
+  "created_at": "2026-11-29T21:45:16Z",
+  "user": "nvidia",
+  "text": "We’ve taken the latest in AI from San Jose to Berlin, and now we’re heading to Washington, D.C. #NVIDIAGTC DC starts on Tuesday. Who's ready?",
+  "zh": "英伟达：人工智能展示已从圣何塞、柏林转到华盛顿，GTC 华盛顿站周二开始。",
+  "url": "https://x.com/nvidia/status/2127156968091525286"
  },
  {
-  "id": "2125998024040038833",
-  "created_at": "2026-11-26T17:00:02Z",
-  "user": "esa",
-  "text": "Two asteroids, up close, from @ESA_Hera yesterday. The biggest @ESAGaia data release yet next Wednesday. Not a quiet week.",
-  "zh": "欧空局：昨天赫拉探测器近距离拍到两颗小行星。下周三将发布迄今最大的盖亚数据，这周并不平静。",
-  "url": "https://x.com/esa/status/2125998024040038833"
- },
- {
-  "id": "2125915027819446402",
-  "created_at": "2026-11-26T11:30:14Z",
-  "user": "NASA",
-  "text": "LIVE: Watch the Progress 97 spacecraft arrive and dock to the @space_station after a two-day trip.  The unpiloted spacecraft will autonomously dock at 7:11am ET (1211 UTC), delivering food, fuel, and supplies.",
-  "zh": "NASA：Progress 97 货运飞船经两天飞行后，将于世界时 12:11（北京时间 20:11）自主对接国际空间站，运送食品、燃料和补给。",
-  "url": "https://x.com/NASA/status/2125915027819446402"
- },
- {
-  "id": "2125797463047258119",
-  "created_at": "2026-11-26T03:43:05Z",
+  "id": "2127138886363279411",
+  "created_at": "2026-11-29T20:33:25Z",
   "user": "elonmusk",
-  "text": "Every child in America will receive two SpaceX shares, one from the company and one from me personally",
-  "zh": "马斯克：美国每个孩子将获得两股SpaceX股份，一股来自公司，一股由我个人赠送",
-  "url": "https://x.com/elonmusk/status/2125797463047258119"
+  "text": "We are fixing a bug in the X software that caused video dwell time on iOS to be double-counted. This should reduce the amount of video slop you see. Sorry for the inconvenience.",
+  "zh": "马斯克：X 正在修复一个软件错误，此前会把 iOS 上的视频停留时长重复计算，这应会减少你看到的低质视频。给大家带来不便，抱歉。",
+  "url": "https://x.com/elonmusk/status/2127138886363279411"
  },
  {
-  "id": "2125686741969314071",
-  "created_at": "2026-11-25T20:23:07Z",
-  "user": "WhiteHouse",
-  "text": "Reports from Iowa are that the Army’s mitigation efforts have far exceeded expectations.",
-  "zh": "白宫：称爱荷华方面的消息显示，陆军的缓解措施效果远超预期。",
-  "url": "https://x.com/WhiteHouse/status/2125686741969314071"
+  "id": "2127119151957237920",
+  "created_at": "2026-11-29T19:15:00Z",
+  "user": "NASA",
+  "text": "Have you finished your application to join NASA's astronaut corps? Time is running out — submit your info by 11:59 p.m. EST on Thursday, Dec. 3.",
+  "zh": "NASA：加入航天员队伍的申请将于周四（12月3日）美国东部时间晚上11:59截止，请尽快提交。",
+  "url": "https://x.com/NASA/status/2127119151957237920"
  },
  {
-  "id": "2125682701672087612",
-  "created_at": "2026-11-25T20:07:04Z",
-  "user": "federalreserve",
-  "text": "@USOCC and the Consumer Financial Protection Bureau announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans.",
-  "zh": "美联储：与货币监理署、消费者金融保护局共同公布高价抵押贷款中较小贷款可豁免评估的美元门槛。",
-  "url": "https://x.com/federalreserve/status/2125682701672087612"
+  "id": "2127108500866126131",
+  "created_at": "2026-11-29T18:32:41Z",
+  "user": "elonmusk",
+  "text": "Connecting @SpaceX Colossus 2 to TVA at half a megavolt! This will provide almost a gigawatt of additional power.",
+  "zh": "马斯克：正在把SpaceX的Colossus 2以约50万伏接入田纳西河谷管理局（TVA），大约还能再增加近1吉瓦电力。",
+  "url": "https://x.com/elonmusk/status/2127108500866126131"
  },
  {
-  "id": "2125681502079881291",
-  "created_at": "2026-11-25T20:02:18Z",
-  "user": "federalreserve",
-  "text": "and the Consumer Financial Protection Bureau announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions.",
-  "zh": "美联储：与消费者金融保护局共同公布诚实借贷和消费者租赁规则的适用美元门槛。",
-  "url": "https://x.com/federalreserve/status/2125681502079881291"
- },
- {
-  "id": "2125671356339499494",
-  "created_at": "2026-11-25T19:21:59Z",
+  "id": "2127103736019566868",
+  "created_at": "2026-11-29T18:13:45Z",
   "user": "SpaceX",
-  "text": "SpaceX is building the infrastructure of the future and working to make life multiplanetary. We believe ownership of the company creating these systems should extend to the next generation of Americans. Today, we are committing one SpaceX share to millions of American children",
-  "zh": "SpaceX：宣布向数百万美国儿童各赠一股公司股票，认为打造多行星生存基础设施的公司所有权应延伸到下一代美国人。",
-  "url": "https://x.com/SpaceX/status/2125671356339499494"
+  "text": "Falcon 9 launches its fifth @northropgrumman Cygnus cargo mission to the @Space_Station",
+  "zh": "SpaceX：猎鹰9号发射了与诺斯罗普·格鲁曼合作的第五次Cygnus货运任务，前往国际空间站。",
+  "url": "https://x.com/SpaceX/status/2127103736019566868"
  },
  {
-  "id": "2125670164821852505",
-  "created_at": "2026-11-25T19:17:14Z",
-  "user": "federalreserve",
-  "text": "Read about economic conditions in Reserve Bank Districts in the #BeigeBook.",
-  "zh": "美联储：已发布最新《褐皮书》，介绍各储备区经济状况。",
-  "url": "https://x.com/federalreserve/status/2125670164821852505"
+  "id": "2127083559101853960",
+  "created_at": "2026-11-29T16:53:34Z",
+  "user": "SpaceX",
+  "text": "This “story” is patently false. The same week Iran threatens Starlink, having previously declared SpaceX and Starlink as military targets, the Washington Post publishes this grossly inaccurate story. To be clear, we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces. Because it never happened. We told the Washington Post weeks ago that their story was false. They recklessly published this hit piece anyway.",
+  "zh": "SpaceX：华盛顿邮报关于伊朗使用星链的报道完全不实。公司称，无论内部还是五角大楼都没有证据表明伊朗军队使用过星链；他们数周前已告知该报报道有误，但对方仍刊登。",
+  "url": "https://x.com/SpaceX/status/2127083559101853960"
  },
  {
-  "id": "2125653121208656145",
-  "created_at": "2026-11-25T18:09:31Z",
+  "id": "2127071288443244762",
+  "created_at": "2026-11-29T16:04:48Z",
+  "user": "SpaceX",
+  "text": "Cygnus XL separation confirmed. The spacecraft is expected to reach the @Space_Station for capture on Tuesday, December 1 at 2:35 a.m. ET",
+  "zh": "SpaceX：已确认Cygnus XL与火箭分离，预计美国东部时间12月1日凌晨2:35抵达空间站并被捕获。",
+  "url": "https://x.com/SpaceX/status/2127071288443244762"
+ },
+ {
+  "id": "2126959524456079404",
+  "created_at": "2026-11-29T08:40:42Z",
+  "user": "elonmusk",
+  "text": "Tesla Model Y is the best-selling car on Earth — quoting: Tesla Model Y is now the #2 best-selling car in Europe in 2026. Europe's best-selling cars from January through October 2026: #1 Dacia Sandero 181,080; #2 Tesla Model Y 175,862, up 51.6% year over year.",
+  "zh": "马斯克称Model Y是全球最畅销车型。所转帖说，2026年1月至10月，Model Y在欧洲销量175,862辆、排第二，同比增51.6%。",
+  "url": "https://x.com/elonmusk/status/2126959524456079404"
+ },
+ {
+  "id": "2126813848846123230",
+  "created_at": "2026-11-28T23:01:50Z",
+  "user": "elonmusk",
+  "text": "Starlink helps connect schools — quoting: Starlink now connects 100% of rural schools in Tamaulipas, Mexico. The state government plans to connect the remaining 700 urban schools by January 2027, bringing internet access to over 6,000 schools statewide.",
+  "zh": "马斯克：Starlink在帮学校联网。所转帖说，墨西哥塔毛利帕斯州农村学校已全部接通，州政府计划2027年1月再接通剩余约700所城市学校，覆盖全州6000多所学校。",
+  "url": "https://x.com/elonmusk/status/2126813848846123230"
+ },
+ {
+  "id": "2126740781373575601",
+  "created_at": "2026-11-28T18:11:29Z",
+  "user": "elonmusk",
+  "text": "Starlink saves lives — quoting: Starlink helped rescue five people, including a child, stranded in freezing conditions in Argentina. Two pickup trucks became trapped in snow on a remote mountain road in Neuquén with no mobile signal. Their Starlink connection allowed them to call for help.",
+  "zh": "马斯克：Starlink能救命。所转帖说，阿根廷内乌肯偏远雪路有五人（含一名儿童）被困、没有手机信号，靠Starlink呼救并与救援人员保持联系。",
+  "url": "https://x.com/elonmusk/status/2126740781373575601"
+ },
+ {
+  "id": "2126722802543931845",
+  "created_at": "2026-11-28T17:00:03Z",
   "user": "esa",
-  "text": "BIG NEWS! We have a whole new look at Dimorphos, the first asteroid humans have ever moved. @ESA_Hera mission has captured Dimorphos completing a full orbit around its larger companion, Didymos. Look closely and you will see the impact site come into view, and Dimorphos",
-  "zh": "欧空局：赫拉探测器拍到迪莫弗斯绕伴星迪迪莫斯运行完整一圈的新图像，可看到撞击点；这是人类首次移动过的小行星。",
-  "url": "https://x.com/esa/status/2125653121208656145"
- },
- {
-  "id": "2125649126398591003",
-  "created_at": "2026-11-25T17:53:39Z",
-  "user": "SpaceX",
-  "text": "Teams encapsulated the Cygnus XL spacecraft earlier this week ahead of Falcon 9’s launch of @northropgrumman's commercial resupply mission to the @Space_Station. Liftoff is targeted for 10:47 a.m. ET on Sunday, November 29.",
-  "zh": "SpaceX：已完成 Cygnus XL 整流罩封装，猎鹰9号计划于11月29日周日美东时间上午10:47发射，为诺格执行国际空间站商业补给任务。",
-  "url": "https://x.com/SpaceX/status/2125649126398591003"
- },
- {
-  "id": "2125638790593274259",
-  "created_at": "2026-11-25T17:12:34Z",
-  "user": "sama",
-  "text": "We’re now testing Private Inference, our latest offering as part of OpenAI Private Intelligence, with a small group of customers. Stronger privacy protections will make frontier AI useful for a lot more work, and business privacy is important for a healthy ecosystem. Reach out",
-  "zh": "阿尔特曼：OpenAI 正在小范围客户中测试 Private Inference（私有推理），作为 Private Intelligence 的最新服务，以加强企业隐私保护。",
-  "url": "https://x.com/sama/status/2125638790593274259"
- },
- {
-  "id": "2125637438710153247",
-  "created_at": "2026-11-25T17:07:12Z",
-  "user": "SpaceX",
-  "text": "Our supercompute site in Cochise County has been designed with Arizona in mind: no gas plant, no industrial water use, and a dry-cooling closed-loop water system. SpaceX will also invest $50B+ into the area, bringing 1,000 local permanent jobs and up to 5,500 construction jobs to",
-  "zh": "SpaceX：科奇斯县超算中心按亚利桑那条件设计，不用燃气电厂、不取工业用水，并采用干冷闭式循环；还将向当地投资逾500亿美元，带来约1000个长期岗位和最多5500个建筑岗位。",
-  "url": "https://x.com/SpaceX/status/2125637438710153247"
- },
- {
-  "id": "2125627317263466739",
-  "created_at": "2026-11-25T16:26:59Z",
-  "user": "AnthropicAI",
-  "text": "We recently migrated our Messages API from Python to Rust. On our engineering blog, we share how we used the existing service to verify the new one, with teams of Claude agents tracking down and fixing differences between the two versions.",
-  "zh": "Anthropic：已将 Messages API 从 Python 迁到 Rust，并在工程博客介绍如何用原服务校验新服务、由多组 Claude 智能体排查两边差异。",
-  "url": "https://x.com/AnthropicAI/status/2125627317263466739"
- },
- {
-  "id": "2125597813405012435",
-  "created_at": "2026-11-25T14:29:45Z",
-  "user": "WhiteHouse",
-  "text": "NEW: U.S. Economy Grows FASTER THAN EXPECTED in Q3. HUGE.",
-  "zh": "白宫：称美国经济第三季度增速快于预期。",
-  "url": "https://x.com/WhiteHouse/status/2125597813405012435"
- },
- {
-  "id": "2125567252254564840",
-  "created_at": "2026-11-25T12:28:18Z",
-  "user": "federalreserve",
-  "text": "Speech by Vice Chair for Supervision Bowman on modernizing banking supervision: a shared agenda for the Americas.",
-  "zh": "美联储：监管副主席鲍曼发表演讲，谈推进美洲银行监管现代化的共同议程。",
-  "url": "https://x.com/federalreserve/status/2125567252254564840"
+  "text": "Same rocket. Bigger boosters. For the fourth time, Ariane 6 flew with four boosters. This flight saw Ariane 6 use its P160C-based boosters. Each one carries 14 tonnes more propellant than a P120C, 156 tonnes in all per booster, and stands 14.5 m tall. That means up to 15% more performance, or around 2 extra tonnes to low Earth orbit. It was the tenth Ariane 6 flight and the tenth successful orbit insertion in a row. Ariane 6 has now delivered 136 Amazon Leo satellites so far. In all, 13 countries work on Ariane 6.",
+  "zh": "欧空局：阿里安6第四次使用四枚助推器飞行，并首次用上P160C助推器；每枚多带14吨推进剂，性能最多提升约15%，近地轨道运力大约多2吨。这是阿里安6第10次飞行，也是连续第10次成功入轨，迄今已把136颗亚马逊Leo卫星送入轨道。",
+  "url": "https://x.com/esa/status/2126722802543931845"
  }
 ]
