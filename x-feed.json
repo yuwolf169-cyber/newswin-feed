@@ -1,5 +1,93 @@
 [
  {
+  "id": "2127538548119339339",
+  "created_at": "2026-11-30T23:01:32Z",
+  "user": "AnthropicAI",
+  "text": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\n\nThe results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).\n\nFor real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.\n\nWe shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.",
+  "zh": "Anthropic：发布一批格密码学理论论文，研究即便量子计算机也难以破解的加密方法",
+  "url": "https://x.com/AnthropicAI/status/2127538548119339339"
+ },
+ {
+  "id": "2127523430367101246",
+  "created_at": "2026-11-30T22:01:27Z",
+  "user": "federalreserve",
+  "text": "Now available: Testimony by Vice Chair for Supervision Bowman on supervision and regulation:\n\nWatch testimony live tomorrow, 12/1, at 10:00 a.m.",
+  "zh": "美联储：监管副主席鲍曼关于监管的证词现已发布，将于12月1日上午10时直播",
+  "url": "https://x.com/federalreserve/status/2127523430367101246"
+ },
+ {
+  "id": "2127501968574926952",
+  "created_at": "2026-11-30T20:36:11Z",
+  "user": "WhiteHouse",
+  "text": "MADE DC SAFE AGAIN.\n\n'Trump’s DC crime crackdown tops 20,000 arrests as more Americans say capital is safe'",
+  "zh": "白宫：特朗普的华盛顿特区治安整顿逮捕已超2万，更多美国人认为首都已更安全",
+  "url": "https://x.com/WhiteHouse/status/2127501968574926952"
+ },
+ {
+  "id": "2127486983433814464",
+  "created_at": "2026-11-30T19:36:38Z",
+  "user": "nvidianewsroom",
+  "text": "NVIDIA, @CrusoeAI, Highrise AI, @nebiusai, and SDS AI are expanding AI infrastructure in Israel.\n\nNew AI factories, coming online in phases through 2030, will give local startups, researchers, and businesses more capacity to build and run AI.\n\nRead the news:",
+  "zh": "英伟达：与Crusoe AI、Highrise AI、Nebius和SDS AI在以色列扩建AI基础设施，新AI工厂将分阶段至2030年投运",
+  "url": "https://x.com/nvidianewsroom/status/2127486983433814464"
+ },
+ {
+  "id": "2127481816756216165",
+  "created_at": "2026-11-30T19:16:06Z",
+  "user": "sama",
+  "text": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control.",
+  "zh": "奥特曼：ChatGPT上线四周年，称人工智能进步惊人，但对未来更有保留，必须设定限制以确保人类保持掌控",
+  "url": "https://x.com/sama/status/2127481816756216165"
+ },
+ {
+  "id": "2127480431457251787",
+  "created_at": "2026-11-30T19:10:36Z",
+  "user": "nvidianewsroom",
+  "text": "NVIDIA is expanding its national security and export control compliance programs to strengthen oversight of how its technology is sold, deployed, and accessed worldwide.\n\nRead the release:",
+  "zh": "英伟达：扩大国家安全与出口管制合规项目，加强对技术销售、部署和访问的全球监管",
+  "url": "https://x.com/nvidianewsroom/status/2127480431457251787"
+ },
+ {
+  "id": "2127480202645123439",
+  "created_at": "2026-11-30T19:09:41Z",
+  "user": "WhiteHouse",
+  "text": "A ‘Silent War’ Grips Iran as Its Economy Strains Under U.S. Blockade",
+  "zh": "白宫：报道称伊朗经济在美国封锁下承压，陷入“沉默战争”",
+  "url": "https://x.com/WhiteHouse/status/2127480202645123439"
+ },
+ {
+  "id": "2127474840118702200",
+  "created_at": "2026-11-30T18:48:23Z",
+  "user": "OpenAI",
+  "text": "People must remain in control of the future.\n\nWe believe AI should expand human potential, not diminish human agency. That belief is both the reason to keep building smarter AI and the reason to place limits on superintelligence.\n\nWe propose two principles to help chart that path:",
+  "zh": "OpenAI：提出原则，认为人工智能应扩展人类潜能而非削弱自主性，须对超级智能设限以确保人类掌控未来",
+  "url": "https://x.com/OpenAI/status/2127474840118702200"
+ },
+ {
+  "id": "2127465305836269862",
+  "created_at": "2026-11-30T18:10:29Z",
+  "user": "WhiteHouse",
+  "text": "Incomes up and poverty down, major wins for the American people.\n\nAs a result of President Trump's effective economic policies, household incomes are at historic highs and poverty rates have never been lower.",
+  "zh": "白宫：称在特朗普经济政策下，美家庭收入处于历史高位，贫困率降至最低",
+  "url": "https://x.com/WhiteHouse/status/2127465305836269862"
+ },
+ {
+  "id": "2127445862754222188",
+  "created_at": "2026-11-30T16:53:14Z",
+  "user": "NASA",
+  "text": "‘Tis the season of red and green decorations, and Cassiopeia A got the memo.\n\nCassiopeia A is a collection of remains from an exploded star. This image taken by @NASAWebb helps to reveal new details of this supernova remnant’s past and evolution.",
+  "zh": "NASA：韦伯望远镜拍摄到仙后座A超新星遗迹新细节，揭示其过去与演化",
+  "url": "https://x.com/NASA/status/2127445862754222188"
+ },
+ {
+  "id": "2127445477880979782",
+  "created_at": "2026-11-30T16:51:42Z",
+  "user": "elonmusk",
+  "text": "USAID sent $2.5B of your money to the Taliban — quoting @WallStreetApes: After the Taliban took over Afghanistan in August 2021, USAID kept the money flowing. USAID sent $2.5 BILLION of our tax money from 2022-2024 to the Taliban",
+  "zh": "马斯克：美国国际开发署向塔利班输送了25亿美元纳税人资金",
+  "url": "https://x.com/elonmusk/status/2127445477880979782"
+ },
+ {
   "id": "2127331223408132364",
   "created_at": "2026-11-30T09:17:42Z",
   "user": "SpaceX",
@@ -94,29 +182,5 @@
   "text": "Tesla Model Y is the best-selling car on Earth — quoting: Tesla Model Y is now the #2 best-selling car in Europe in 2026. Europe's best-selling cars from January through October 2026: #1 Dacia Sandero 181,080; #2 Tesla Model Y 175,862, up 51.6% year over year.",
   "zh": "马斯克称Model Y是全球最畅销车型。所转帖说，2026年1月至10月，Model Y在欧洲销量175,862辆、排第二，同比增51.6%。",
   "url": "https://x.com/elonmusk/status/2126959524456079404"
- },
- {
-  "id": "2126813848846123230",
-  "created_at": "2026-11-28T23:01:50Z",
-  "user": "elonmusk",
-  "text": "Starlink helps connect schools — quoting: Starlink now connects 100% of rural schools in Tamaulipas, Mexico. The state government plans to connect the remaining 700 urban schools by January 2027, bringing internet access to over 6,000 schools statewide.",
-  "zh": "马斯克：Starlink在帮学校联网。所转帖说，墨西哥塔毛利帕斯州农村学校已全部接通，州政府计划2027年1月再接通剩余约700所城市学校，覆盖全州6000多所学校。",
-  "url": "https://x.com/elonmusk/status/2126813848846123230"
- },
- {
-  "id": "2126740781373575601",
-  "created_at": "2026-11-28T18:11:29Z",
-  "user": "elonmusk",
-  "text": "Starlink saves lives — quoting: Starlink helped rescue five people, including a child, stranded in freezing conditions in Argentina. Two pickup trucks became trapped in snow on a remote mountain road in Neuquén with no mobile signal. Their Starlink connection allowed them to call for help.",
-  "zh": "马斯克：Starlink能救命。所转帖说，阿根廷内乌肯偏远雪路有五人（含一名儿童）被困、没有手机信号，靠Starlink呼救并与救援人员保持联系。",
-  "url": "https://x.com/elonmusk/status/2126740781373575601"
- },
- {
-  "id": "2126722802543931845",
-  "created_at": "2026-11-28T17:00:03Z",
-  "user": "esa",
-  "text": "Same rocket. Bigger boosters. For the fourth time, Ariane 6 flew with four boosters. This flight saw Ariane 6 use its P160C-based boosters. Each one carries 14 tonnes more propellant than a P120C, 156 tonnes in all per booster, and stands 14.5 m tall. That means up to 15% more performance, or around 2 extra tonnes to low Earth orbit. It was the tenth Ariane 6 flight and the tenth successful orbit insertion in a row. Ariane 6 has now delivered 136 Amazon Leo satellites so far. In all, 13 countries work on Ariane 6.",
-  "zh": "欧空局：阿里安6第四次使用四枚助推器飞行，并首次用上P160C助推器；每枚多带14吨推进剂，性能最多提升约15%，近地轨道运力大约多2吨。这是阿里安6第10次飞行，也是连续第10次成功入轨，迄今已把136颗亚马逊Leo卫星送入轨道。",
-  "url": "https://x.com/esa/status/2126722802543931845"
  }
 ]
