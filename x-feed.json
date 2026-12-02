@@ -1,5 +1,125 @@
 [
  {
+  "id": "2127909918565126393",
+  "created_at": "2026-12-01T23:37:13Z",
+  "user": "tim_cook",
+  "text": "Warren Buffett was one of a kind. He believed in Apple when others didn't, and was a man of extraordinary wisdom, kindness, and integrity. We will miss him greatly, and may he rest in peace.",
+  "zh": "库克：巴菲特独一无二，曾在他人不看好时投资苹果，其人充满智慧、善良与正直，我们将深切怀念。",
+  "url": "https://x.com/tim_cook/status/2127909918565126393"
+ },
+ {
+  "id": "2127906938143011054",
+  "created_at": "2026-12-01T23:25:23Z",
+  "user": "satyanadella",
+  "text": "Grateful for all Warren taught us! Keep learning, think for the long term, and use what you have to make a difference for others.\n\nMy thoughts are with his family and friends, and the entire community.",
+  "zh": "纳德拉：感谢巴菲特的教诲；持续学习、着眼长远、用己所能帮助他人，并向其亲友及社区致哀。",
+  "url": "https://x.com/satyanadella/status/2127906938143011054"
+ },
+ {
+  "id": "2127892578137764159",
+  "created_at": "2026-12-01T22:28:19Z",
+  "user": "SECGov",
+  "text": "TODAY: The Commission announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively, Morgan Stanley) for violations of Regulation SBSR's transaction reporting requirements.",
+  "zh": "美国证交会：已就摩根士丹利旗下三家实体违反证券型互换交易报告规则达成和解处罚。",
+  "url": "https://x.com/SECGov/status/2127892578137764159"
+ },
+ {
+  "id": "2127886337613427117",
+  "created_at": "2026-12-01T22:03:31Z",
+  "user": "nvidia",
+  "text": "Introducing NVIDIA Nemotron 4, supporting long-running coding agents that work for days — and soon, weeks.\n\n@karibriski at #NVIDIAGTC DC:",
+  "zh": "英伟达：推出 Nemotron 4，可支持连续运行数天、不久将达数周的编程智能体。",
+  "url": "https://x.com/nvidia/status/2127886337613427117"
+ },
+ {
+  "id": "2127870806701302146",
+  "created_at": "2026-12-01T21:01:48Z",
+  "user": "federalreserve",
+  "text": "@federalreserve finalizes a rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure:",
+  "zh": "美联储：最终敲定规则，允许美国银行和信用社通过中介使用 FedNow 即时支付服务转账。",
+  "url": "https://x.com/federalreserve/status/2127870806701302146"
+ },
+ {
+  "id": "2127855687975747659",
+  "created_at": "2026-12-01T20:01:44Z",
+  "user": "NASA",
+  "text": "As December arrives, 2026 comes to a close. Here’s what’s up in the sky as we wrap up the year:\n- Our planet gives Europa Clipper a boost\n- The Geminids decorate the night\n- The winter solstice occurs on Dec. 21",
+  "zh": "美国航天局：12月看点包括地球为欧罗巴快船加速、双子座流星雨，以及12月21日冬至。",
+  "url": "https://x.com/NASA/status/2127855687975747659"
+ },
+ {
+  "id": "2127847797278048618",
+  "created_at": "2026-12-01T19:30:23Z",
+  "user": "nvidia",
+  "text": "Our customers have already placed Vera Rubin in the hands of their customers and are in production today.\n\n#NVIDIAGTC",
+  "zh": "英伟达：客户已将 Vera Rubin 交到其下游客户手中，目前已投入生产。",
+  "url": "https://x.com/nvidia/status/2127847797278048618"
+ },
+ {
+  "id": "2127838266606907495",
+  "created_at": "2026-12-01T18:52:30Z",
+  "user": "WhiteHouse",
+  "text": "President Trump meets with the President of Azerbaijan, strengthening relations, advancing U.S. economic and national security, and bringing billions in Azerbaijani investments to America through his America First agenda. 🇺🇸🇦🇿\n\nDelivering for America on the world stage.",
+  "zh": "白宫：特朗普与阿塞拜疆总统会晤，强化关系并推动阿方对美投资数十亿美元。",
+  "url": "https://x.com/WhiteHouse/status/2127838266606907495"
+ },
+ {
+  "id": "2127810568619012413",
+  "created_at": "2026-12-01T17:02:27Z",
+  "user": "sundarpichai",
+  "text": "Exciting milestone for AI in biology! Our new open foundation model CellGemma predicts how human cells react to medicines to help accelerate cancer research.\n\nWorking with our academic partners, we ran 1M+ simulations across nearly 20k human genes + 15k small molecules to prioritize candidate drugs that boost key target surface proteins. Tested in the lab, those drugs worked, enabling solid-tumor CAR T therapy to eliminate resistant human thyroid cancer cells.\n\nBuilt on Gemma 4 E4B, CellGemma can run locally on a single workstation GPU for virtual screens. Open weights under an Apache 2.0 license are live today for researchers everywhere.",
+  "zh": "皮查伊：谷歌发布开源基础模型 CellGemma，可预测人体细胞对药物的反应以加速癌症研究，已完成超100万次模拟，覆盖近2万个基因和1.5万种小分子。",
+  "url": "https://x.com/sundarpichai/status/2127810568619012413"
+ },
+ {
+  "id": "2127794934560211202",
+  "created_at": "2026-12-01T16:00:19Z",
+  "user": "esa",
+  "text": "How much science can fit inside one space laboratory? 141 experiments in just five years.\n\nConducted by science teams in Europe’s Columbus laboratory aboard the International Space Station from 2021 to 2026, they explored questions we can’t investigate in the same way on Earth.\n\nThat’s why we’re boosting European space exploration\n\nOn 15 December, ministers from ESA Member States meet in Rome for #IMM26, where their choices will shape Europe’s future in space.\n\nRead more here:",
+  "zh": "欧洲航天局：国际空间站欧洲哥伦布实验舱在2021至2026年间完成141项实验。",
+  "url": "https://x.com/esa/status/2127794934560211202"
+ },
+ {
+  "id": "2127773957495595124",
+  "created_at": "2026-12-01T15:12:10Z",
+  "user": "elonmusk",
+  "text": "Starlink saves lives — quoting @XFreeze: Starlink just helped rescuers locate two men stranded overnight in the snow in Kazakhstan, in an area with ZERO mobile coverage. Their vehicle became trapped in a snowdrift about 15 km from Bozaygyr in the Akmola region.",
+  "zh": "马斯克：星链能救命。 — quoting @XFreeze: 星链帮助救援人员在哈萨克斯坦无手机信号的雪地里找到两名被困一夜的男子。",
+  "url": "https://x.com/elonmusk/status/2127773957495595124"
+ },
+ {
+  "id": "2127771918228947178",
+  "created_at": "2026-12-01T14:28:52Z",
+  "user": "esa",
+  "text": "BepiColombo is arriving at Mercury after an eight-year journey!\n\nJournalists are invited to join us on 10 December at our Mission Control in Germany or online for an update on the mission’s arrival and separation of its two orbiters.\n\nRegister by 9 December:",
+  "zh": "欧洲航天局：BepiColombo 在八年飞行后即将抵达水星，将于12月10日通报两颗轨道器分离情况。",
+  "url": "https://x.com/esa/status/2127771918228947178"
+ },
+ {
+  "id": "2127767663716040768",
+  "created_at": "2026-12-01T14:11:57Z",
+  "user": "elonmusk",
+  "text": "Performance is significantly higher than a standard Vera Rubin rack. How much higher? You’ll see. — quoting @XFreeze: SpaceX and NVIDIA have officially unveiled their jointly developed supercomputer designed to bring Super Intelligence (SI) compute into space at massive scale. Meet Kyber Galaxy, a space-qualified computing platform based on NVIDIA's Vera Rubin NVL72 architecture.",
+  "zh": "马斯克：性能显著高于标准 Vera Rubin 机柜，具体高出多少稍后公布。 — quoting @XFreeze: SpaceX 与英伟达联合推出面向太空的超级计算机 Kyber Galaxy（基于 Vera Rubin NVL72）。",
+  "url": "https://x.com/elonmusk/status/2127767663716040768"
+ },
+ {
+  "id": "2127714621377122552",
+  "created_at": "2026-12-01T10:41:11Z",
+  "user": "nvidianewsroom",
+  "text": "🆕 @cerebras and NVIDIA announce a multiyear collaboration to accelerate agents, combining NVIDIA accelerated computing and Dynamo inference software with Cerebras’ Wafer Scale Engine.\n\nNews from #NVIDIAGTC:",
+  "zh": "英伟达新闻：与 Cerebras 达成多年合作，结合英伟达加速计算、Dynamo 推理软件与 Cerebras 晶圆级引擎，以加速智能体。",
+  "url": "https://x.com/nvidianewsroom/status/2127714621377122552"
+ },
+ {
+  "id": "2127706594309980434",
+  "created_at": "2026-12-01T10:09:17Z",
+  "user": "nvidianewsroom",
+  "text": "🆕 Announcing the NVIDIA Space Computing platform, featuring NVIDIA Kyber Galaxy infrastructure codesigned with @SpaceX. 🛰️\n\nNews from #NVIDIAGTC:",
+  "zh": "英伟达新闻：发布太空计算平台，其中 Kyber Galaxy 基础设施与 SpaceX 联合设计。",
+  "url": "https://x.com/nvidianewsroom/status/2127706594309980434"
+ },
+ {
   "id": "2127648715968328164",
   "created_at": "2026-12-01T06:19:18Z",
   "user": "elonmusk",
@@ -150,61 +270,5 @@
   "text": "Axios: The U.S. economy is RIPPING. The U.S. economy grew at a 4.3% annual rate in the July-through-September quarter, according to the second revision to GDP data — well above the 3.4% originally reported. The strong results have continued into Q4.",
   "zh": "白宫转发Axios：美国三季度GDP年化增速第二次修正为4.3%，高于初次公布的3.4%；称这一强劲势头已延续到四季度。",
   "url": "https://x.com/WhiteHouse/status/2127211222655218146"
- },
- {
-  "id": "2127156968091525286",
-  "created_at": "2026-11-29T21:45:16Z",
-  "user": "nvidia",
-  "text": "We’ve taken the latest in AI from San Jose to Berlin, and now we’re heading to Washington, D.C. #NVIDIAGTC DC starts on Tuesday. Who's ready?",
-  "zh": "英伟达：人工智能展示已从圣何塞、柏林转到华盛顿，GTC 华盛顿站周二开始。",
-  "url": "https://x.com/nvidia/status/2127156968091525286"
- },
- {
-  "id": "2127138886363279411",
-  "created_at": "2026-11-29T20:33:25Z",
-  "user": "elonmusk",
-  "text": "We are fixing a bug in the X software that caused video dwell time on iOS to be double-counted. This should reduce the amount of video slop you see. Sorry for the inconvenience.",
-  "zh": "马斯克：X 正在修复一个软件错误，此前会把 iOS 上的视频停留时长重复计算，这应会减少你看到的低质视频。给大家带来不便，抱歉。",
-  "url": "https://x.com/elonmusk/status/2127138886363279411"
- },
- {
-  "id": "2127119151957237920",
-  "created_at": "2026-11-29T19:15:00Z",
-  "user": "NASA",
-  "text": "Have you finished your application to join NASA's astronaut corps? Time is running out — submit your info by 11:59 p.m. EST on Thursday, Dec. 3.",
-  "zh": "NASA：加入航天员队伍的申请将于周四（12月3日）美国东部时间晚上11:59截止，请尽快提交。",
-  "url": "https://x.com/NASA/status/2127119151957237920"
- },
- {
-  "id": "2127108500866126131",
-  "created_at": "2026-11-29T18:32:41Z",
-  "user": "elonmusk",
-  "text": "Connecting @SpaceX Colossus 2 to TVA at half a megavolt! This will provide almost a gigawatt of additional power.",
-  "zh": "马斯克：正在把SpaceX的Colossus 2以约50万伏接入田纳西河谷管理局（TVA），大约还能再增加近1吉瓦电力。",
-  "url": "https://x.com/elonmusk/status/2127108500866126131"
- },
- {
-  "id": "2127103736019566868",
-  "created_at": "2026-11-29T18:13:45Z",
-  "user": "SpaceX",
-  "text": "Falcon 9 launches its fifth @northropgrumman Cygnus cargo mission to the @Space_Station",
-  "zh": "SpaceX：猎鹰9号发射了与诺斯罗普·格鲁曼合作的第五次Cygnus货运任务，前往国际空间站。",
-  "url": "https://x.com/SpaceX/status/2127103736019566868"
- },
- {
-  "id": "2127083559101853960",
-  "created_at": "2026-11-29T16:53:34Z",
-  "user": "SpaceX",
-  "text": "This “story” is patently false. The same week Iran threatens Starlink, having previously declared SpaceX and Starlink as military targets, the Washington Post publishes this grossly inaccurate story. To be clear, we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces. Because it never happened. We told the Washington Post weeks ago that their story was false. They recklessly published this hit piece anyway.",
-  "zh": "SpaceX：华盛顿邮报关于伊朗使用星链的报道完全不实。公司称，无论内部还是五角大楼都没有证据表明伊朗军队使用过星链；他们数周前已告知该报报道有误，但对方仍刊登。",
-  "url": "https://x.com/SpaceX/status/2127083559101853960"
- },
- {
-  "id": "2127071288443244762",
-  "created_at": "2026-11-29T16:04:48Z",
-  "user": "SpaceX",
-  "text": "Cygnus XL separation confirmed. The spacecraft is expected to reach the @Space_Station for capture on Tuesday, December 1 at 2:35 a.m. ET",
-  "zh": "SpaceX：已确认Cygnus XL与火箭分离，预计美国东部时间12月1日凌晨2:35抵达空间站并被捕获。",
-  "url": "https://x.com/SpaceX/status/2127071288443244762"
  }
 ]
