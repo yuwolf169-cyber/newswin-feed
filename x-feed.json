@@ -1,5 +1,13 @@
 [
  {
+  "id": "2127923202923860274",
+  "created_at": "2026-12-02T00:30:01Z",
+  "user": "OpenAI",
+  "text": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our expanded partnership with @AWS. Our teams will also work directly with customers through a joint forward-deployed engineering offering.\n\nEligible customers will get early access to GPT-6.2 Cyber through the OpenAI API, Codex, and Amazon Bedrock. On Bedrock, that early access builds on what eligible AWS customers can already use today, with GPT-6 Cyber through Daybreak Red and GPT-6 Sol and GPT-6 Luna through Daybreak Blue.\n\nLearn more about our partnership: \nApply for cyber credits for essential services:",
+  "zh": "OpenAI：发布 GPT-6.2 Cyber，具备更强网络安全能力和更高效的 token 使用，并将投入最高 2500 万美元的 AWS 额度，资助关键服务行业的网络安全应用。",
+  "url": "https://x.com/OpenAI/status/2127923202923860274"
+ },
+ {
   "id": "2127909918565126393",
   "created_at": "2026-12-01T23:37:13Z",
   "user": "tim_cook",
