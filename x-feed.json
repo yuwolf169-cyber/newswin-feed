@@ -1,5 +1,61 @@
 [
  {
+  "id": "2128275305320399293",
+  "created_at": "2026-12-02T23:49:08Z",
+  "user": "OpenAI",
+  "text": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).\n\nTogether, we've made important technical progress that will allow us to keep our models available in a tool developers use everyday.",
+  "zh": "OpenAI：已与SpaceX达成新协议，将包括Astra在内的OpenAI模型引入Build（原Cursor），并称已取得重要技术进展，以便继续在开发者日常使用的工具中提供这些模型。",
+  "url": "https://x.com/OpenAI/status/2128275305320399293"
+ },
+ {
+  "id": "2128272228483568008",
+  "created_at": "2026-12-02T23:36:55Z",
+  "user": "nvidia",
+  "text": "Modeling a billion grid scenarios in a day could help us plan for America’s growing electricity needs.\n\nUnder Secretary for Science at @ENERGY Darío Gil and NVIDIA’s @ia_buck discuss what that makes possible, plus a project aiming to make nuclear reactor design and permitting 10x faster.",
+  "zh": "英伟达：一天模拟10亿种电网情景，有助于规划美国不断增长的电力需求；能源部科学副部长Darío Gil与英伟达的Ian Buck讨论了其意义，以及一项旨在将核反应堆设计和许可加快10倍的项目。",
+  "url": "https://x.com/nvidia/status/2128272228483568008"
+ },
+ {
+  "id": "2128248766792618217",
+  "created_at": "2026-12-02T22:03:41Z",
+  "user": "sama",
+  "text": "Dots come to Plus today! And the EU.\n\nAlso a redesign of the ChatGPT app I like much better. — quoting @OpenAI: Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nRolling out now in ChatGPT.",
+  "zh": "奥特曼：Dots今日登陆ChatGPT Plus，也进入欧盟；他还说更喜欢新的ChatGPT应用改版。 — quoting @OpenAI: Dots现已包含在全球Plus、Pro、Business和Enterprise方案中，欧盟、英国、冰岛、挪威、瑞士和列支敦士登也已覆盖，正在ChatGPT中推出。",
+  "url": "https://x.com/sama/status/2128248766792618217"
+ },
+ {
+  "id": "2128193948124619259",
+  "created_at": "2026-12-02T18:25:51Z",
+  "user": "OpenAI",
+  "text": "Customers can now run our models inside their own data centers with AWS AI Factories through Amazon Bedrock.\n\n@AWScloud builds and operates the dedicated infrastructure. Inference stays within the customer's security perimeter, and teams can use the same Amazon Bedrock APIs they use in AWS Regions.",
+  "zh": "OpenAI：客户现在可通过Amazon Bedrock，在AWS AI Factories中于自有数据中心运行其模型；由AWS建设和运营专用基础设施，推理留在客户安全边界内，并可使用与AWS区域相同的Bedrock接口。",
+  "url": "https://x.com/OpenAI/status/2128193948124619259"
+ },
+ {
+  "id": "2128191064435802542",
+  "created_at": "2026-12-02T18:14:24Z",
+  "user": "AnthropicAI",
+  "text": "How is AI use connected to people’s wellbeing?\n\nWe ran a paid observational study that surveyed ~2,000 Claude users about their life satisfaction, capabilities, relationships, and self-knowledge. Then we followed up with ~600 of them six months later and compared their answers with data on their AI use.\n\nWe found that how much people used AI didn’t say much about their wellbeing. What mattered more was how they used AI—in particular, people who used AI more intentionally tended to also have higher wellbeing. There was also a small dip in how capable people felt over the six months, which was steepest among 18- to 24-year-olds, the group that used AI the least intentionally.\n\nThis is early research. The links we found were modest, and because our study was observational, we can’t say what causes what. But it’s a start to understanding how AI use may affect people’s wellbeing, while the technology is still relatively new.",
+  "zh": "Anthropic：对约2000名Claude用户做了有偿观察研究，并在六个月后回访约600人。研究发现，使用量与幸福感关系不大，更关键的是如何使用——更有意识地使用的人幸福感往往更高；六个月内自我能力感略有下降，在18至24岁、使用最不有意识的群体中最明显。研究尚早，关联幅度不大，且无法推断因果关系。",
+  "url": "https://x.com/AnthropicAI/status/2128191064435802542"
+ },
+ {
+  "id": "2128176058906399018",
+  "created_at": "2026-12-02T17:14:46Z",
+  "user": "sundarpichai",
+  "text": "Today we’re launching Gemini 4 Live + Gemini 4 Live Translate.\n\nGemini 4 Live is over 3x faster (0.39s TTFA) compared to Gemini 3.8 Live and reaches 79.6% on Tau Voice v2 with high thinking for multi-step tasks.\n\nGemini 4 Live Translate supports 70+ languages and nearly halves initial wait times, handling complex pairs like English-to-Hindi with natural, everyday phrasing.",
+  "zh": "皮查伊：今日推出Gemini 4 Live和Gemini 4 Live Translate。Gemini 4 Live比Gemini 3.8 Live快3倍以上（首音时延0.39秒），在Tau Voice v2高思考多步任务上达到79.6%；Live Translate支持70多种语言，并将初始等待时间缩短近一半，能处理英语到印地语等复杂语对，表达更接近日常用语。",
+  "url": "https://x.com/sundarpichai/status/2128176058906399018"
+ },
+ {
+  "id": "2128156198516015494",
+  "created_at": "2026-12-02T15:55:51Z",
+  "user": "USTreasury",
+  "text": "Today, on the 100th day of Operation Economic Outcast, @FinCENnews took steps to sever the UAE branches of United Bank Limited from accessing U.S. correspondent banking. The Office of Foreign Assets Control today also sanctioned UAE-based Pakistani national Omer Farooq Butt, who exploited his position at United Bank Limited UAE to facilitate sanctions evasion on behalf of Iran.",
+  "zh": "美国财政部：在“经济放逐行动”满100天之际，金融犯罪执法网络采取措施切断联合银行（United Bank Limited）阿联酋分行进入美国代理行体系；海外资产控制办公室同时制裁阿联酋籍巴基斯坦人Omer Farooq Butt，指其利用在该行阿联酋分行的职位，为伊朗规避制裁提供便利。",
+  "url": "https://x.com/USTreasury/status/2128156198516015494"
+ },
+ {
   "id": "2128055365384458275",
   "created_at": "2026-12-02T09:15:11Z",
   "user": "esa",
@@ -182,93 +238,5 @@
   "text": "Thanks to the AGY team for getting this quick/important step clarified for AGY devs. Met with the team today to prioritize more improvements across account security, processes and support - lot more improvements to come! — quoting @_mohansolo: Hey all, we heard your feedback that our previous Antigravity Terms of Service caused some confusion, so we’ve updated them to be more clear about what’s acceptable use, including allowing developers to call the AGY harness from other harnesses. More importantly, we’re being explicit that violations of these terms would only impact AGY access with an appeal path for reenablement. This will have no impact on your broader Google account. We want you to build amazing things with AGY and we hope this helps!",
   "zh": "皮查伊：感谢AGY团队为开发者澄清重要步骤，今日已与团队会面，将优先改进账户安全、流程与支持；并转引称已更新Antigravity条款，违规只影响AGY权限、不影响谷歌账号",
   "url": "https://x.com/sundarpichai/status/2127606738878874103"
- },
- {
-  "id": "2127538548119339339",
-  "created_at": "2026-11-30T23:01:32Z",
-  "user": "AnthropicAI",
-  "text": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\n\nThe results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).\n\nFor real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.\n\nWe shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.",
-  "zh": "Anthropic：发布一批格密码学理论论文，研究即便量子计算机也难以破解的加密方法",
-  "url": "https://x.com/AnthropicAI/status/2127538548119339339"
- },
- {
-  "id": "2127523430367101246",
-  "created_at": "2026-11-30T22:01:27Z",
-  "user": "federalreserve",
-  "text": "Now available: Testimony by Vice Chair for Supervision Bowman on supervision and regulation:\n\nWatch testimony live tomorrow, 12/1, at 10:00 a.m.",
-  "zh": "美联储：监管副主席鲍曼关于监管的证词现已发布，将于12月1日上午10时直播",
-  "url": "https://x.com/federalreserve/status/2127523430367101246"
- },
- {
-  "id": "2127501968574926952",
-  "created_at": "2026-11-30T20:36:11Z",
-  "user": "WhiteHouse",
-  "text": "MADE DC SAFE AGAIN.\n\n'Trump’s DC crime crackdown tops 20,000 arrests as more Americans say capital is safe'",
-  "zh": "白宫：特朗普的华盛顿特区治安整顿逮捕已超2万，更多美国人认为首都已更安全",
-  "url": "https://x.com/WhiteHouse/status/2127501968574926952"
- },
- {
-  "id": "2127486983433814464",
-  "created_at": "2026-11-30T19:36:38Z",
-  "user": "nvidianewsroom",
-  "text": "NVIDIA, @CrusoeAI, Highrise AI, @nebiusai, and SDS AI are expanding AI infrastructure in Israel.\n\nNew AI factories, coming online in phases through 2030, will give local startups, researchers, and businesses more capacity to build and run AI.\n\nRead the news:",
-  "zh": "英伟达：与Crusoe AI、Highrise AI、Nebius和SDS AI在以色列扩建AI基础设施，新AI工厂将分阶段至2030年投运",
-  "url": "https://x.com/nvidianewsroom/status/2127486983433814464"
- },
- {
-  "id": "2127481816756216165",
-  "created_at": "2026-11-30T19:16:06Z",
-  "user": "sama",
-  "text": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control.",
-  "zh": "奥特曼：ChatGPT上线四周年，称人工智能进步惊人，但对未来更有保留，必须设定限制以确保人类保持掌控",
-  "url": "https://x.com/sama/status/2127481816756216165"
- },
- {
-  "id": "2127480431457251787",
-  "created_at": "2026-11-30T19:10:36Z",
-  "user": "nvidianewsroom",
-  "text": "NVIDIA is expanding its national security and export control compliance programs to strengthen oversight of how its technology is sold, deployed, and accessed worldwide.\n\nRead the release:",
-  "zh": "英伟达：扩大国家安全与出口管制合规项目，加强对技术销售、部署和访问的全球监管",
-  "url": "https://x.com/nvidianewsroom/status/2127480431457251787"
- },
- {
-  "id": "2127480202645123439",
-  "created_at": "2026-11-30T19:09:41Z",
-  "user": "WhiteHouse",
-  "text": "A ‘Silent War’ Grips Iran as Its Economy Strains Under U.S. Blockade",
-  "zh": "白宫：报道称伊朗经济在美国封锁下承压，陷入“沉默战争”",
-  "url": "https://x.com/WhiteHouse/status/2127480202645123439"
- },
- {
-  "id": "2127474840118702200",
-  "created_at": "2026-11-30T18:48:23Z",
-  "user": "OpenAI",
-  "text": "People must remain in control of the future.\n\nWe believe AI should expand human potential, not diminish human agency. That belief is both the reason to keep building smarter AI and the reason to place limits on superintelligence.\n\nWe propose two principles to help chart that path:",
-  "zh": "OpenAI：提出原则，认为人工智能应扩展人类潜能而非削弱自主性，须对超级智能设限以确保人类掌控未来",
-  "url": "https://x.com/OpenAI/status/2127474840118702200"
- },
- {
-  "id": "2127465305836269862",
-  "created_at": "2026-11-30T18:10:29Z",
-  "user": "WhiteHouse",
-  "text": "Incomes up and poverty down, major wins for the American people.\n\nAs a result of President Trump's effective economic policies, household incomes are at historic highs and poverty rates have never been lower.",
-  "zh": "白宫：称在特朗普经济政策下，美家庭收入处于历史高位，贫困率降至最低",
-  "url": "https://x.com/WhiteHouse/status/2127465305836269862"
- },
- {
-  "id": "2127445862754222188",
-  "created_at": "2026-11-30T16:53:14Z",
-  "user": "NASA",
-  "text": "‘Tis the season of red and green decorations, and Cassiopeia A got the memo.\n\nCassiopeia A is a collection of remains from an exploded star. This image taken by @NASAWebb helps to reveal new details of this supernova remnant’s past and evolution.",
-  "zh": "NASA：韦伯望远镜拍摄到仙后座A超新星遗迹新细节，揭示其过去与演化",
-  "url": "https://x.com/NASA/status/2127445862754222188"
- },
- {
-  "id": "2127445477880979782",
-  "created_at": "2026-11-30T16:51:42Z",
-  "user": "elonmusk",
-  "text": "USAID sent $2.5B of your money to the Taliban — quoting @WallStreetApes: After the Taliban took over Afghanistan in August 2021, USAID kept the money flowing. USAID sent $2.5 BILLION of our tax money from 2022-2024 to the Taliban",
-  "zh": "马斯克：美国国际开发署向塔利班输送了25亿美元纳税人资金",
-  "url": "https://x.com/elonmusk/status/2127445477880979782"
  }
 ]
