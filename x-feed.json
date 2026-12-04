@@ -1,5 +1,69 @@
 [
  {
+  "id": "2128634286739747013",
+  "created_at": "2026-12-03T23:35:36Z",
+  "user": "SpaceX",
+  "text": "This proposal is about improving public safety around an active rocket launch facility, permanently protecting sensitive coastal habitat, and providing Texas with resources to expand its state park system and create better recreational opportunities. Boca Chica Beach is not",
+  "zh": "SpaceX：这项提议旨在提升现役火箭发射场周边的公共安全，永久保护敏感的海岸栖息地，并为得州提供资源以扩建州立公园、改善休闲条件。",
+  "url": "https://x.com/SpaceX/status/2128634286739747013"
+ },
+ {
+  "id": "2128624134309683492",
+  "created_at": "2026-12-03T22:55:16Z",
+  "user": "WhiteHouse",
+  "text": "HISTORIC WIN. BAAJA, a generational law, will deliver: Lower energy bills. Faster permits. More building. Data centers pay their own way. $1,300 in annual family savings. Up to $1.5T in new investment. Less red tape. Fewer delays.",
+  "zh": "白宫：两党美国可负担与就业法案（BAAJA）将带来更低的能源账单、更快的许可和更多建设；数据中心自付成本，每个家庭每年节省约1300美元，新投资最多可达1.5万亿美元，并减少繁文缛节和延误。",
+  "url": "https://x.com/WhiteHouse/status/2128624134309683492"
+ },
+ {
+  "id": "2128606123565748272",
+  "created_at": "2026-12-03T21:43:42Z",
+  "user": "Tesla",
+  "text": "Our Chip Fab at Giga Texas will commission machinery in the first half of 2027, with the first test chip around June. Volume production still targeting late 2028. At full scale, Terafab will stretch across 100M sq ft as the largest building of any kind on Earth. After 2032, it",
+  "zh": "特斯拉：得州超级工厂的芯片厂将在2027年上半年调试设备，首枚测试芯片大约在6月，量产仍瞄准2028年底。全面建成后，Terafab占地将达1亿平方英尺，成为地球上最大的建筑。",
+  "url": "https://x.com/Tesla/status/2128606123565748272"
+ },
+ {
+  "id": "2128604219531989330",
+  "created_at": "2026-12-03T21:36:08Z",
+  "user": "Tesla",
+  "text": "There are now over 1,000 Cybercabs in Texas And our entire fleet has driven over 10 million autonomous miles Robotaxi brings freedom to travel for everyone in 8 cities today: Austin, Dallas, Houston, San Antonio, Fort Worth, Miami, Tampa, Orlando Coming next: Las Vegas,",
+  "zh": "特斯拉：得州现有超过1000辆Cybercab，整个车队自动驾驶里程已超过1000万英里。Robotaxi目前在奥斯汀、达拉斯、休斯敦、圣安东尼奥、沃斯堡、迈阿密、坦帕和奥兰多8个城市运营，接下来是拉斯维加斯。",
+  "url": "https://x.com/Tesla/status/2128604219531989330"
+ },
+ {
+  "id": "2128596701346767117",
+  "created_at": "2026-12-03T21:06:15Z",
+  "user": "NASA",
+  "text": "Hello and goodbye, Europa Clipper! Today, Europa Clipper is flying by Earth for the last time to get a gravitational boost toward its destination: Jupiter.",
+  "zh": "NASA：欧罗巴快船今天最后一次飞掠地球，借助引力加速飞向目的地木星。",
+  "url": "https://x.com/NASA/status/2128596701346767117"
+ },
+ {
+  "id": "2128580034936087028",
+  "created_at": "2026-12-03T20:00:02Z",
+  "user": "OpenAI",
+  "text": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities. Nonprofits can choose whichever AI tools best serve their work. OpenAI experts and engineers will work alongside them to support those choices and",
+  "zh": "OpenAI：OpenAI基金会承诺向Frontier for All投入1亿美元，帮助非营利组织用人工智能服务所在社区。非营利组织可自行选择最合适的AI工具，OpenAI的专家和工程师会一起支持。",
+  "url": "https://x.com/OpenAI/status/2128580034936087028"
+ },
+ {
+  "id": "2128536733155479702",
+  "created_at": "2026-12-03T17:07:58Z",
+  "user": "sundarpichai",
+  "text": "MedGemma 2 is our most advanced open model for healthcare, built on Gemma 4. It moves beyond Q&A to help developers build real-world applications that can help clinicians pull from authorized medical records, evaluate clinical scores, and answer medical questions with grounding",
+  "zh": "皮查伊：MedGemma 2是基于Gemma 4的最先进开源医疗模型。它不止于问答，还能帮助开发者构建实际应用，协助临床医生从授权病历中提取信息、评估临床评分，并有依据地回答医学问题。",
+  "url": "https://x.com/sundarpichai/status/2128536733155479702"
+ },
+ {
+  "id": "2128531843163316535",
+  "created_at": "2026-12-03T16:48:32Z",
+  "user": "WhiteHouse",
+  "text": "\"The investigation of NVIDIA and its leadership should be strong, tough, and concise, but then, if nothing important is found, Mr. Huang... must be allowed to go and continue to develop what he does better than anyone in the World has ever done, and that's not even close!\"",
+  "zh": "白宫：引述称，对英伟达及其领导层的调查应当有力、严厉且简洁；如果没有发现重要问题，就应让黄仁勋继续去做他比世界上任何人都做得更好的事。",
+  "url": "https://x.com/WhiteHouse/status/2128531843163316535"
+ },
+ {
   "id": "2128383114523123984",
   "created_at": "2026-12-03T06:57:32Z",
   "user": "elonmusk",
@@ -142,125 +206,5 @@
   "text": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our expanded partnership with @AWS. Our teams will also work directly with customers through a joint forward-deployed engineering offering.\n\nEligible customers will get early access to GPT-6.2 Cyber through the OpenAI API, Codex, and Amazon Bedrock. On Bedrock, that early access builds on what eligible AWS customers can already use today, with GPT-6 Cyber through Daybreak Red and GPT-6 Sol and GPT-6 Luna through Daybreak Blue.\n\nLearn more about our partnership: \nApply for cyber credits for essential services:",
   "zh": "OpenAI：发布 GPT-6.2 Cyber，具备更强网络安全能力和更高效的 token 使用，并将投入最高 2500 万美元的 AWS 额度，资助关键服务行业的网络安全应用。",
   "url": "https://x.com/OpenAI/status/2127923202923860274"
- },
- {
-  "id": "2127909918565126393",
-  "created_at": "2026-12-01T23:37:13Z",
-  "user": "tim_cook",
-  "text": "Warren Buffett was one of a kind. He believed in Apple when others didn't, and was a man of extraordinary wisdom, kindness, and integrity. We will miss him greatly, and may he rest in peace.",
-  "zh": "库克：巴菲特独一无二，曾在他人不看好时投资苹果，其人充满智慧、善良与正直，我们将深切怀念。",
-  "url": "https://x.com/tim_cook/status/2127909918565126393"
- },
- {
-  "id": "2127906938143011054",
-  "created_at": "2026-12-01T23:25:23Z",
-  "user": "satyanadella",
-  "text": "Grateful for all Warren taught us! Keep learning, think for the long term, and use what you have to make a difference for others.\n\nMy thoughts are with his family and friends, and the entire community.",
-  "zh": "纳德拉：感谢巴菲特的教诲；持续学习、着眼长远、用己所能帮助他人，并向其亲友及社区致哀。",
-  "url": "https://x.com/satyanadella/status/2127906938143011054"
- },
- {
-  "id": "2127892578137764159",
-  "created_at": "2026-12-01T22:28:19Z",
-  "user": "SECGov",
-  "text": "TODAY: The Commission announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively, Morgan Stanley) for violations of Regulation SBSR's transaction reporting requirements.",
-  "zh": "美国证交会：已就摩根士丹利旗下三家实体违反证券型互换交易报告规则达成和解处罚。",
-  "url": "https://x.com/SECGov/status/2127892578137764159"
- },
- {
-  "id": "2127886337613427117",
-  "created_at": "2026-12-01T22:03:31Z",
-  "user": "nvidia",
-  "text": "Introducing NVIDIA Nemotron 4, supporting long-running coding agents that work for days — and soon, weeks.\n\n@karibriski at #NVIDIAGTC DC:",
-  "zh": "英伟达：推出 Nemotron 4，可支持连续运行数天、不久将达数周的编程智能体。",
-  "url": "https://x.com/nvidia/status/2127886337613427117"
- },
- {
-  "id": "2127870806701302146",
-  "created_at": "2026-12-01T21:01:48Z",
-  "user": "federalreserve",
-  "text": "@federalreserve finalizes a rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure:",
-  "zh": "美联储：最终敲定规则，允许美国银行和信用社通过中介使用 FedNow 即时支付服务转账。",
-  "url": "https://x.com/federalreserve/status/2127870806701302146"
- },
- {
-  "id": "2127855687975747659",
-  "created_at": "2026-12-01T20:01:44Z",
-  "user": "NASA",
-  "text": "As December arrives, 2026 comes to a close. Here’s what’s up in the sky as we wrap up the year:\n- Our planet gives Europa Clipper a boost\n- The Geminids decorate the night\n- The winter solstice occurs on Dec. 21",
-  "zh": "美国航天局：12月看点包括地球为欧罗巴快船加速、双子座流星雨，以及12月21日冬至。",
-  "url": "https://x.com/NASA/status/2127855687975747659"
- },
- {
-  "id": "2127847797278048618",
-  "created_at": "2026-12-01T19:30:23Z",
-  "user": "nvidia",
-  "text": "Our customers have already placed Vera Rubin in the hands of their customers and are in production today.\n\n#NVIDIAGTC",
-  "zh": "英伟达：客户已将 Vera Rubin 交到其下游客户手中，目前已投入生产。",
-  "url": "https://x.com/nvidia/status/2127847797278048618"
- },
- {
-  "id": "2127838266606907495",
-  "created_at": "2026-12-01T18:52:30Z",
-  "user": "WhiteHouse",
-  "text": "President Trump meets with the President of Azerbaijan, strengthening relations, advancing U.S. economic and national security, and bringing billions in Azerbaijani investments to America through his America First agenda. 🇺🇸🇦🇿\n\nDelivering for America on the world stage.",
-  "zh": "白宫：特朗普与阿塞拜疆总统会晤，强化关系并推动阿方对美投资数十亿美元。",
-  "url": "https://x.com/WhiteHouse/status/2127838266606907495"
- },
- {
-  "id": "2127810568619012413",
-  "created_at": "2026-12-01T17:02:27Z",
-  "user": "sundarpichai",
-  "text": "Exciting milestone for AI in biology! Our new open foundation model CellGemma predicts how human cells react to medicines to help accelerate cancer research.\n\nWorking with our academic partners, we ran 1M+ simulations across nearly 20k human genes + 15k small molecules to prioritize candidate drugs that boost key target surface proteins. Tested in the lab, those drugs worked, enabling solid-tumor CAR T therapy to eliminate resistant human thyroid cancer cells.\n\nBuilt on Gemma 4 E4B, CellGemma can run locally on a single workstation GPU for virtual screens. Open weights under an Apache 2.0 license are live today for researchers everywhere.",
-  "zh": "皮查伊：谷歌发布开源基础模型 CellGemma，可预测人体细胞对药物的反应以加速癌症研究，已完成超100万次模拟，覆盖近2万个基因和1.5万种小分子。",
-  "url": "https://x.com/sundarpichai/status/2127810568619012413"
- },
- {
-  "id": "2127794934560211202",
-  "created_at": "2026-12-01T16:00:19Z",
-  "user": "esa",
-  "text": "How much science can fit inside one space laboratory? 141 experiments in just five years.\n\nConducted by science teams in Europe’s Columbus laboratory aboard the International Space Station from 2021 to 2026, they explored questions we can’t investigate in the same way on Earth.\n\nThat’s why we’re boosting European space exploration\n\nOn 15 December, ministers from ESA Member States meet in Rome for #IMM26, where their choices will shape Europe’s future in space.\n\nRead more here:",
-  "zh": "欧洲航天局：国际空间站欧洲哥伦布实验舱在2021至2026年间完成141项实验。",
-  "url": "https://x.com/esa/status/2127794934560211202"
- },
- {
-  "id": "2127773957495595124",
-  "created_at": "2026-12-01T15:12:10Z",
-  "user": "elonmusk",
-  "text": "Starlink saves lives — quoting @XFreeze: Starlink just helped rescuers locate two men stranded overnight in the snow in Kazakhstan, in an area with ZERO mobile coverage. Their vehicle became trapped in a snowdrift about 15 km from Bozaygyr in the Akmola region.",
-  "zh": "马斯克：星链能救命。 — quoting @XFreeze: 星链帮助救援人员在哈萨克斯坦无手机信号的雪地里找到两名被困一夜的男子。",
-  "url": "https://x.com/elonmusk/status/2127773957495595124"
- },
- {
-  "id": "2127771918228947178",
-  "created_at": "2026-12-01T14:28:52Z",
-  "user": "esa",
-  "text": "BepiColombo is arriving at Mercury after an eight-year journey!\n\nJournalists are invited to join us on 10 December at our Mission Control in Germany or online for an update on the mission’s arrival and separation of its two orbiters.\n\nRegister by 9 December:",
-  "zh": "欧洲航天局：BepiColombo 在八年飞行后即将抵达水星，将于12月10日通报两颗轨道器分离情况。",
-  "url": "https://x.com/esa/status/2127771918228947178"
- },
- {
-  "id": "2127767663716040768",
-  "created_at": "2026-12-01T14:11:57Z",
-  "user": "elonmusk",
-  "text": "Performance is significantly higher than a standard Vera Rubin rack. How much higher? You’ll see. — quoting @XFreeze: SpaceX and NVIDIA have officially unveiled their jointly developed supercomputer designed to bring Super Intelligence (SI) compute into space at massive scale. Meet Kyber Galaxy, a space-qualified computing platform based on NVIDIA's Vera Rubin NVL72 architecture.",
-  "zh": "马斯克：性能显著高于标准 Vera Rubin 机柜，具体高出多少稍后公布。 — quoting @XFreeze: SpaceX 与英伟达联合推出面向太空的超级计算机 Kyber Galaxy（基于 Vera Rubin NVL72）。",
-  "url": "https://x.com/elonmusk/status/2127767663716040768"
- },
- {
-  "id": "2127714621377122552",
-  "created_at": "2026-12-01T10:41:11Z",
-  "user": "nvidianewsroom",
-  "text": "🆕 @cerebras and NVIDIA announce a multiyear collaboration to accelerate agents, combining NVIDIA accelerated computing and Dynamo inference software with Cerebras’ Wafer Scale Engine.\n\nNews from #NVIDIAGTC:",
-  "zh": "英伟达新闻：与 Cerebras 达成多年合作，结合英伟达加速计算、Dynamo 推理软件与 Cerebras 晶圆级引擎，以加速智能体。",
-  "url": "https://x.com/nvidianewsroom/status/2127714621377122552"
- },
- {
-  "id": "2127706594309980434",
-  "created_at": "2026-12-01T10:09:17Z",
-  "user": "nvidianewsroom",
-  "text": "🆕 Announcing the NVIDIA Space Computing platform, featuring NVIDIA Kyber Galaxy infrastructure codesigned with @SpaceX. 🛰️\n\nNews from #NVIDIAGTC:",
-  "zh": "英伟达新闻：发布太空计算平台，其中 Kyber Galaxy 基础设施与 SpaceX 联合设计。",
-  "url": "https://x.com/nvidianewsroom/status/2127706594309980434"
  }
 ]
