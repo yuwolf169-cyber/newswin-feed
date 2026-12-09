@@ -1,5 +1,157 @@
 [
  {
+  "id": "2130435099921465558",
+  "created_at": "2026-12-08T22:51:24Z",
+  "user": "USTreasury",
+  "text": "Today, Sec. Scott Bessent delivered remarks on the first 100 days of Operation Economic Outcast, outlining Treasury's continued efforts to dismantle the Iranian regime's financial networks and sever every economic lifeline that sustains it.",
+  "zh": "美国财政部：贝森特就“经济弃儿行动”前100天发表讲话，概述财政部继续瓦解伊朗政权金融网络、切断其经济生命线的努力。",
+  "url": "https://x.com/USTreasury/status/2130435099921465558"
+ },
+ {
+  "id": "2130430880464470440",
+  "created_at": "2026-12-08T22:34:38Z",
+  "user": "NASA",
+  "text": "We've signed an agreement with the Italian Space Agency to design and develop a lunar habitation module for our Moon Base.",
+  "zh": "NASA：已与意大利航天局签署协议，为其月球基地设计开发月球居住舱。",
+  "url": "https://x.com/NASA/status/2130430880464470440"
+ },
+ {
+  "id": "2130429982266843333",
+  "created_at": "2026-12-08T22:31:03Z",
+  "user": "OpenAI",
+  "text": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that Searchlight Cyber discovered using Codex and our Daybreak models, with OpenAI coordinating the response.",
+  "zh": "OpenAI：微软已修补Windows上.NET Framework的一个严重漏洞，该漏洞由Searchlight Cyber使用Codex和OpenAI的Daybreak模型发现，OpenAI协调了响应。",
+  "url": "https://x.com/OpenAI/status/2130429982266843333"
+ },
+ {
+  "id": "2130395223364686063",
+  "created_at": "2026-12-08T20:12:56Z",
+  "user": "SpaceX",
+  "text": "Falcon 9 will launch SDA-5 mission from Florida, our 36th mission under the NSSL Phase 3 Lane 1 contract",
+  "zh": "SpaceX：猎鹰9号将从佛罗里达发射SDA-5任务，这是NSSL第三阶段第1通道合同下的第36次任务。",
+  "url": "https://x.com/SpaceX/status/2130395223364686063"
+ },
+ {
+  "id": "2130391088187982112",
+  "created_at": "2026-12-08T19:56:30Z",
+  "user": "elonmusk",
+  "text": "What I mean by super intelligence and robotics enabling universal epic income is that everyone can live a better life than any billionaire can today! That’s our goal with Grok and Optimus: making a future that you love.",
+  "zh": "马斯克：所谓超级智能和机器人带来的“全民史诗收入”，是指人人都能过上比今天任何亿万富翁更好的生活；这是Grok和Optimus的目标。",
+  "url": "https://x.com/elonmusk/status/2130391088187982112"
+ },
+ {
+  "id": "2130387112579182788",
+  "created_at": "2026-12-08T19:40:42Z",
+  "user": "elonmusk",
+  "text": "China really is incredible! We need to step up our game in America in many areas, solar being particularly critical. Tesla and SpaceX are building towards 100GW/year production capacity each. Still far below China, which has a~1500GW/year capacity, but a major step in the right direction.",
+  "zh": "马斯克：中国确实了不起，美国需在多方面加把劲，太阳能尤其关键；特斯拉和SpaceX正各自迈向年产能100GW，仍远低于中国约1500GW/年，但已是重大一步。",
+  "url": "https://x.com/elonmusk/status/2130387112579182788"
+ },
+ {
+  "id": "2130380794904317956",
+  "created_at": "2026-12-08T19:15:36Z",
+  "user": "AnthropicAI",
+  "text": "Using Claude, Nolan Koblischke, a PhD student who studies galaxies, has found a new dwarf planet candidate hidden in public telescope data.",
+  "zh": "Anthropic：一名研究星系的博士生用Claude在公开望远镜数据中发现一颗新的矮行星候选体。",
+  "url": "https://x.com/AnthropicAI/status/2130380794904317956"
+ },
+ {
+  "id": "2130367291191968139",
+  "created_at": "2026-12-08T18:21:57Z",
+  "user": "satyanadella",
+  "text": "Given scaling laws we continue to see the frontier models advance, and new capabilities “emerge” (e.g. cryptography & cyber). We are effectively at a point where we have two frontiers. Sovereign frontier with dual use capabilities. And a Commercial frontier with broad diffusion.",
+  "zh": "纳德拉：随着规模定律，前沿模型持续进步并涌现新能力（如密码学与网络）；实际上存在两条前沿：具有双重用途能力的主权前沿，以及广泛扩散的商业前沿。",
+  "url": "https://x.com/satyanadella/status/2130367291191968139"
+ },
+ {
+  "id": "2130363882011082801",
+  "created_at": "2026-12-08T18:08:24Z",
+  "user": "WhiteHouse",
+  "text": "In 100 days, Operation Economic Outcast has severed the Iranian regime’s remaining financial lifelines. Iran is running out of options.",
+  "zh": "白宫：经济弃儿行动100天内切断了伊朗政权剩余的金融生命线，伊朗选择越来越少。",
+  "url": "https://x.com/WhiteHouse/status/2130363882011082801"
+ },
+ {
+  "id": "2130354457565421885",
+  "created_at": "2026-12-08T17:30:57Z",
+  "user": "sundarpichai",
+  "text": "Until now the challenge with image generation hasn't been creating something new, it's been changing one small thing without losing the things you liked. Now with Nano Banana 3 you can isolate and edit specific objects with a tap or prompt, and export with transparent backgrounds.",
+  "zh": "皮查伊：图像生成的难点一直是改动一小处却不丢掉喜欢的部分；Nano Banana 3现在可以点选或用提示单独编辑特定物体，并导出透明背景。",
+  "url": "https://x.com/sundarpichai/status/2130354457565421885"
+ },
+ {
+  "id": "2130333231279136994",
+  "created_at": "2026-12-08T16:06:36Z",
+  "user": "WhiteHouse",
+  "text": "Bloomberg: Iran Declares National Holiday to Save Fuel Under US Blockade",
+  "zh": "白宫转发彭博：美国封锁下，伊朗宣布全国放假以节省燃料。",
+  "url": "https://x.com/WhiteHouse/status/2130333231279136994"
+ },
+ {
+  "id": "2130332001689292905",
+  "created_at": "2026-12-08T16:01:43Z",
+  "user": "elonmusk",
+  "text": "I met with Obama in 2015 to request that there be a safety regulatory agency for AI, just like there is for all matters that affect public safety",
+  "zh": "马斯克：2015年曾会见奥巴马，请求设立AI安全监管机构，就像所有涉及公共安全的领域一样。",
+  "url": "https://x.com/elonmusk/status/2130332001689292905"
+ },
+ {
+  "id": "2130330729842372827",
+  "created_at": "2026-12-08T15:56:40Z",
+  "user": "WhiteHouse",
+  "text": "Mike Waltz is set to prioritize President Trump's America First agenda in his new role as White House Press Secretary.",
+  "zh": "白宫：迈克·沃尔兹将出任白宫新闻秘书，并优先推进特朗普的“美国优先”议程。",
+  "url": "https://x.com/WhiteHouse/status/2130330729842372827"
+ },
+ {
+  "id": "2130329067228672489",
+  "created_at": "2026-12-08T15:50:03Z",
+  "user": "SECGov",
+  "text": "The SEC proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non-security crypto assets.",
+  "zh": "美国证监会：提议修订现有规则并提出新规则，为经纪交易商财务责任要求适用于代币化证券和非证券加密资产提供综合框架。",
+  "url": "https://x.com/SECGov/status/2130329067228672489"
+ },
+ {
+  "id": "2130308889682063790",
+  "created_at": "2026-12-08T14:29:53Z",
+  "user": "satyanadella",
+  "text": "AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it: Place legal limits on the development and use of the most dangerous AI capabilities; Adopt safety regulation, including government evaluations, for advanced frontier models.",
+  "zh": "纳德拉：AI安全不能等，呼吁从多方面采取行动，包括对最危险AI能力的开发和使用设定法律限制，并对先进前沿模型采取包括政府评估在内的安全监管。",
+  "url": "https://x.com/satyanadella/status/2130308889682063790"
+ },
+ {
+  "id": "2130168905188376904",
+  "created_at": "2026-12-08T05:13:38Z",
+  "user": "elonmusk",
+  "text": "People don’t understand just how sentient Teslas are becoming",
+  "zh": "马斯克：人们不明白特斯拉正变得多么有感知。",
+  "url": "https://x.com/elonmusk/status/2130168905188376904"
+ },
+ {
+  "id": "2130110790514749931",
+  "created_at": "2026-12-08T01:22:42Z",
+  "user": "elonmusk",
+  "text": "Controlling a robot arm just by thinking",
+  "zh": "马斯克：仅靠意念就能控制机械臂。",
+  "url": "https://x.com/elonmusk/status/2130110790514749931"
+ },
+ {
+  "id": "2130105136706167114",
+  "created_at": "2026-12-08T01:00:14Z",
+  "user": "satyanadella",
+  "text": "Same models, different harnesses, and the harness makes the difference. Great to see Copilot CLI tied for first on the Hugging Face leaderboard.",
+  "zh": "纳德拉：同样的模型、不同的运行框架，框架决定差异；Copilot CLI 在 Hugging Face 排行榜上并列第一。",
+  "url": "https://x.com/satyanadella/status/2130105136706167114"
+ },
+ {
+  "id": "2130100684318290370",
+  "created_at": "2026-12-08T00:42:33Z",
+  "user": "elonmusk",
+  "text": "Starship launches from Cape Canaveral for the first time next month",
+  "zh": "马斯克：星舰下个月将首次从卡纳维拉尔角发射。",
+  "url": "https://x.com/elonmusk/status/2130100684318290370"
+ },
+ {
   "id": "2130062563861991644",
   "created_at": "2026-12-07T22:11:04Z",
   "user": "SpaceX",
@@ -94,69 +246,5 @@
   "text": "PoE2 is one of the best games ever made — quoting @pathofexile: With Path of Exile 2 fully releasing in just a few days, there are still some questions you might have about the launch. In this news post, we’ve gathered some information that might be useful to both new and existing players.",
   "zh": "马斯克：称《流放之路2》（PoE2）是有史以来最好的游戏之一。",
   "url": "https://x.com/elonmusk/status/2129747607430009111"
- },
- {
-  "id": "2129718744012218491",
-  "created_at": "2026-12-06T23:24:51Z",
-  "user": "elonmusk",
-  "text": "This is why rental prices for large, coherent GPU clusters with excellent networking are so valuable!\n\nThe prices we are being offered are eye-wateringly high. Feels almost wrong.",
-  "zh": "马斯克：大型、高互联GPU集群的租用报价高得惊人，几乎让人觉得不对劲。",
-  "url": "https://x.com/elonmusk/status/2129718744012218491"
- },
- {
-  "id": "2129706654359036267",
-  "created_at": "2026-12-06T22:36:49Z",
-  "user": "elonmusk",
-  "text": "Be sure to claim your child’s account!\n\nHoping to be able to distribute the first SpaceX shares within a week or so. \n\nThen another SpaceX share from me personally as soon as my lockup expires in June next year.",
-  "zh": "马斯克：希望约一周内发放首批SpaceX股份，解禁期明年6月到期后再个人赠送一份，并提醒领取孩子的账户。",
-  "url": "https://x.com/elonmusk/status/2129706654359036267"
- },
- {
-  "id": "2129651839171780983",
-  "created_at": "2026-12-06T18:59:00Z",
-  "user": "NASA",
-  "text": "You won't want to miss this.\n\nAfter a successful launch on Aug. 30, @NASARoman is ready to share its first views of our universe. Join us here on Monday, Dec. 7 for the reveal.",
-  "zh": "NASA：罗马空间望远镜将于12月7日（周一）公布首批宇宙观测影像。",
-  "url": "https://x.com/NASA/status/2129651839171780983"
- },
- {
-  "id": "2129625872361525345",
-  "created_at": "2026-12-06T17:15:49Z",
-  "user": "SpaceX",
-  "text": "Full duration six-engine static fire with Starship 43",
-  "zh": "SpaceX：星舰43完成六引擎全时长静态点火。",
-  "url": "https://x.com/SpaceX/status/2129625872361525345"
- },
- {
-  "id": "2129621250704285829",
-  "created_at": "2026-12-06T16:57:27Z",
-  "user": "WhiteHouse",
-  "text": "The groundbreaking of TSMC’s new Arizona factory marks a seismic shift in global power and manufacturing, bringing the technology and resources that power the world BACK TO AMERICA!\n\nThe future will be forged and won by the United States.",
-  "zh": "白宫：台积电亚利桑那新厂动工，称将把驱动世界的科技与制造带回美国。",
-  "url": "https://x.com/WhiteHouse/status/2129621250704285829"
- },
- {
-  "id": "2129616860215676983",
-  "created_at": "2026-12-06T16:40:00Z",
-  "user": "elonmusk",
-  "text": "Was surprising to learn that Gates does not understand technology and he doesn’t even try — quoting @cb_doge: ELON MUSK: Bill Gates is not strong in the sciences. He also called long-range electric trucks impossible while Pepsi was already using them.",
-  "zh": "马斯克：惊讶地发现盖茨不懂技术，而且根本不尝试去懂。 — 引用 @cb_doge：马斯克称盖茨科学功底不强，还曾断言长续航电动卡车不可能，而百事当时已在使用。",
-  "url": "https://x.com/elonmusk/status/2129616860215676983"
- },
- {
-  "id": "2129507934644396418",
-  "created_at": "2026-12-06T09:27:10Z",
-  "user": "elonmusk",
-  "text": "Colossus 2 will be ~double that number within ~30 days — quoting @teslaownersSV: Colossus 2 is the largest AI data center in the world. 1,246 MW of IT power, ahead of Amazon's New Carlisle campus at 1,037 MW and OpenAI's Stargate Abilene at 824 MW.",
-  "zh": "马斯克：Colossus 2将在约30天内达到约该数字的两倍。 — 引用 @teslaownersSV：Colossus 2 是全球最大的 AI 数据中心，IT 功率 1246 兆瓦。",
-  "url": "https://x.com/elonmusk/status/2129507934644396418"
- },
- {
-  "id": "2129398710664823259",
-  "created_at": "2026-12-06T02:13:09Z",
-  "user": "SpaceX",
-  "text": "Falcon 9 launches NROL-132 to orbit from pad 4E in California",
-  "zh": "SpaceX：猎鹰9号从加州4E工位将NROL-132发射入轨。",
-  "url": "https://x.com/SpaceX/status/2129398710664823259"
  }
 ]
