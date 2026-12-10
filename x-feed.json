@@ -1,5 +1,13 @@
 [
  {
+  "id": "2130826397916484025",
+  "created_at": "2026-12-10T00:46:16Z",
+  "user": "USTreasury",
+  "text": "OFAC sanctioned 34 Mexican individuals and entities linked to CJNG",
+  "zh": "美国财政部：外国资产控制办公室制裁了34名与哈利斯科新一代贩毒集团（CJNG）有关的墨西哥个人和实体。",
+  "url": "https://x.com/USTreasury/status/2130826397916484025"
+ },
+ {
   "id": "2130468681448624571",
   "created_at": "2026-12-09T01:04:50Z",
   "user": "USTreasury",
@@ -142,109 +150,5 @@
   "text": "People don’t understand just how sentient Teslas are becoming",
   "zh": "马斯克：人们不明白特斯拉正变得多么有感知。",
   "url": "https://x.com/elonmusk/status/2130168905188376904"
- },
- {
-  "id": "2130110790514749931",
-  "created_at": "2026-12-08T01:22:42Z",
-  "user": "elonmusk",
-  "text": "Controlling a robot arm just by thinking",
-  "zh": "马斯克：仅靠意念就能控制机械臂。",
-  "url": "https://x.com/elonmusk/status/2130110790514749931"
- },
- {
-  "id": "2130105136706167114",
-  "created_at": "2026-12-08T01:00:14Z",
-  "user": "satyanadella",
-  "text": "Same models, different harnesses, and the harness makes the difference. Great to see Copilot CLI tied for first on the Hugging Face leaderboard.",
-  "zh": "纳德拉：同样的模型、不同的运行框架，框架决定差异；Copilot CLI 在 Hugging Face 排行榜上并列第一。",
-  "url": "https://x.com/satyanadella/status/2130105136706167114"
- },
- {
-  "id": "2130100684318290370",
-  "created_at": "2026-12-08T00:42:33Z",
-  "user": "elonmusk",
-  "text": "Starship launches from Cape Canaveral for the first time next month",
-  "zh": "马斯克：星舰下个月将首次从卡纳维拉尔角发射。",
-  "url": "https://x.com/elonmusk/status/2130100684318290370"
- },
- {
-  "id": "2130062563861991644",
-  "created_at": "2026-12-07T22:11:04Z",
-  "user": "SpaceX",
-  "text": "Falcon 9 launches the Eutelsat OneWeb Launch 21 mission to orbit from California, first stage booster returns to Earth",
-  "zh": "SpaceX：猎鹰9号从加州将欧洲通信卫星公司OneWeb第21次发射任务送入轨道，一级助推器返回地球。",
-  "url": "https://x.com/SpaceX/status/2130062563861991644"
- },
- {
-  "id": "2130057909157736470",
-  "created_at": "2026-12-07T21:52:34Z",
-  "user": "WhiteHouse",
-  "text": "President Donald J. Trump presents the 2026 Kennedy Center Honorees with their medallions at the White House, celebrating a lifetime of extraordinary achievement in the performing arts. Paul Anka, David Foster, Andy Garcia, David Mamet & Barbara Mandrell.",
-  "zh": "白宫：特朗普总统在白宫向2026年肯尼迪中心荣誉奖得主颁发奖章，包括保罗·安卡、大卫·福斯特、安迪·加西亚、大卫·马梅特和芭芭拉·曼德雷尔。",
-  "url": "https://x.com/WhiteHouse/status/2130057909157736470"
- },
- {
-  "id": "2130052324366397837",
-  "created_at": "2026-12-07T21:30:23Z",
-  "user": "NASA",
-  "text": "NASARoman reveals its first images — a selection of seven that dazzle and delight!",
-  "zh": "NASA：罗曼太空望远镜公布首批图像，共七张。",
-  "url": "https://x.com/NASA/status/2130052324366397837"
- },
- {
-  "id": "2130051577142538496",
-  "created_at": "2026-12-07T21:27:25Z",
-  "user": "SpaceX",
-  "text": "Starship operations are coming to Florida, with the first Super Heavy booster headed to the Space Coast",
-  "zh": "SpaceX：星舰运营即将登陆佛罗里达，首枚超重型助推器正运往太空海岸。",
-  "url": "https://x.com/SpaceX/status/2130051577142538496"
- },
- {
-  "id": "2130030033788092809",
-  "created_at": "2026-12-07T20:01:48Z",
-  "user": "federalreserve",
-  "text": "October consumer credit up 1.4%; revolving credit down 2.6%; nonrevolving credit up 2.8% (SAAR)",
-  "zh": "美联储：10月消费信贷按年率增长1.4%；循环信贷下降2.6%；非循环信贷增长2.8%。",
-  "url": "https://x.com/federalreserve/status/2130030033788092809"
- },
- {
-  "id": "2130025618704421222",
-  "created_at": "2026-12-07T19:44:16Z",
-  "user": "elonmusk",
-  "text": "The ECHR system has been abused to a catastrophic level. All countries should leave it.",
-  "zh": "马斯克：欧洲人权法院（ECHR）体系已被滥用到灾难性程度，所有国家都应退出。",
-  "url": "https://x.com/elonmusk/status/2130025618704421222"
- },
- {
-  "id": "2130009570680488273",
-  "created_at": "2026-12-07T18:40:29Z",
-  "user": "nvidianewsroom",
-  "text": "NVIDIA is working with Notion, Microsoft, and OpenAI to build on open standards so teams can reuse knowledge, instructions, and workflows across the AI tools they choose.",
-  "zh": "英伟达：正与Notion、微软和OpenAI合作，基于开放标准让团队在所选AI工具间复用已有知识、指令和工作流。",
-  "url": "https://x.com/nvidianewsroom/status/2130009570680488273"
- },
- {
-  "id": "2130002895244570676",
-  "created_at": "2026-12-07T18:13:58Z",
-  "user": "WhiteHouse",
-  "text": "Federal prosecutors are charging 31 individuals in a $730 MILLION healthcare fraud scheme involving fake brokers, wigs, makeup, and patients who never existed.",
-  "zh": "白宫：联邦检察官起诉31人，涉及7.3亿美元医保欺诈，手法包括虚假经纪人、假发、化妆品以及根本不存在的患者。",
-  "url": "https://x.com/WhiteHouse/status/2130002895244570676"
- },
- {
-  "id": "2130001013943722143",
-  "created_at": "2026-12-07T18:06:29Z",
-  "user": "SECGov",
-  "text": "The SEC charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Uncle Nearest for fraudulently raising more than $136 million from investors, many of whom were retail investors in the Black community.",
-  "zh": "美国证监会：指控Uncle Nearest威士忌公司联合创始人Fawn和Keith Weaver、前首席财务官Michael Senzaki及该公司，涉嫌欺诈募集超过1.36亿美元，许多投资者是黑人社区散户。",
-  "url": "https://x.com/SECGov/status/2130001013943722143"
- },
- {
-  "id": "2129984789730177421",
-  "created_at": "2026-12-07T17:02:01Z",
-  "user": "elonmusk",
-  "text": "We live in a bureaucracy, not a democracy",
-  "zh": "马斯克：我们生活在官僚体制中，而不是民主制度中。",
-  "url": "https://x.com/elonmusk/status/2129984789730177421"
  }
 ]
